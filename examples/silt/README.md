@@ -12,7 +12,7 @@ Run the commands below in PowerShell from the ImAI repository root. If you have 
 
 ```powershell
 git clone --depth 1 --branch v1.91.9b https://github.com/ocornut/imgui.git ../imgui-1.91.9b
-cmake -S examples/silt -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DIMGUI_DIR=../imgui-1.91.9b
+cmake -S examples/silt -B build -G Ninja -DCMAKE_BUILD_TYPE=Release "-DIMGUI_DIR=../imgui-1.91.9b"
 cmake --build build
 cmake -E chdir build ctest --output-on-failure
 .\build\SILT.exe
