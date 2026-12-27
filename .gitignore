@@ -1,0 +1,21 @@
+# Local builds and test captures
+/build/
+/examples/silt/build/
+/cmake-build-*/
+*.o
+*.obj
+*.exe
+*.pdb
+imgui.ini
+
+# Python and local workspace state
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+/port.json
