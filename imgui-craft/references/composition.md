@@ -2,15 +2,17 @@
 
 ## Decide what belongs
 
-For [exact matches or ports](fidelity.md), lock the specified details first. Apply the design choices below only to open questions. A component fix needs no new concept. For a new design identify the primary interaction, the longest and most frequent content, and the available viewing conditions. The brief outranks these examples. Where a choice is open, compare two viable structures against the same content. Prefer whichever best supports the main action, fits the narrow case, and preserves the user's intended character. If neither fits, design another. Do not output both proposals unless requested.
+First identify the target and what each image is for. In a rejected result, name the visible fault and check its cause in the target. For a cue like “make my light menu this tidy”, transfer the spacing and alignment. Keep its palette and controls. For [exact matches or ports](fidelity.md), lock the specified details. Leave unrelated decisions alone.
+
+When layout is open, compare two arrangements using the same real content at the narrowest supported width. Which makes the main action easier to find? Cover the second pane mentally. If no action, comparison or useful feedback disappears, drop the duplicate. Allow breathing room on sparse pages. Keep navigation and outer insets steady. A fixed grid or an explicit match takes priority. Show alternatives only on request.
 
 For a merge identify the preferred visual source, indispensable interactions in each version, and any collisions of navigation, shortcuts or state. Assign one owner per setting. Reuse typography, spacing and motion across the combined surface. Combine duplicate commands. Keep independent auxiliary panels outside the main interaction path. Check that the old workflows still work. Keep the specified content and proportions. Borrow other traits only where requested. A gallery row is a starting hypothesis only.
 
-If a user says it feels generic, examine the visible evidence first. Look for uniform boxes without a grouping reason, excessive equal-height filler, oversized controls, decorative copy and weak selected states. Correct the largest mismatch first. One distinctive behavior related to the actual product usually carries more identity than extra decoration.
+If a screen feels generic, look for identical boxes around unrelated tasks, repeated status, decorative copy and weak selection. Find what the user reads or adjusts first. Emphasize it through grouping, spacing and type. Check that the hierarchy still reads with the accent muted before adding effects.
 
 ## Identify the gallery
 
-Use the matching row only. A1–A7 describe window layouts. B1–B12 describe navigation and control patterns. Midnight is entry 6–7 in [menu styles](menus.md). A supplied reference takes priority. Use the approximate proportions below to plan layout at a readable scale. Preserve the app's purpose.
+Use the matching row only. A1–A7 describe window layouts. B1–B12 describe navigation and control patterns. Midnight is entry 6–7 in [menu styles](menus.md). Use proportions only where the brief leaves room. Keep text readable at the target scale.
 
 ## Establish a short visual contract
 
@@ -18,7 +20,7 @@ Crop mentally to the functional shell. Separate host scene, detached windows and
 
 | Family | Layout and recognizable detail |
 | --- | --- |
-| 6–7 · Midnight | Main shell ~415×340 in thumbnail. Labeled rail ~24%, toolbar ~10% of height. Remaining region splits into two near-equal flat columns. Compact inline control and value at the far edge. Fine rules under section titles. Preserve blank space below sparse groups. Preview is a separate, optional satellite outside the shell. |
+| 6–7 · Midnight | Main shell ~415×340 in thumbnail. Labeled rail ~24%, toolbar ~10% of height. Remaining region splits into two near-equal flat columns. Compact inline control and value at the far edge. Fine rules under section titles. Keep requested columns. Otherwise a single group may span the grid. Preview is a separate, optional satellite outside the shell. |
 | A1 · Catalog | Labeled tree roughly one fifth wide. Pinned shortcuts at the bottom. Two repeated lists. Each row owns a title, optional helper line and right action. Align action centers to titles. Keep scene glow out of body copy. |
 | A2 · Inspector | Rounded graphite shell. Left categories, center selection list, right contextual editor with appearance samples below. Only one selected row gets a soft fill. Changing selection must update the editor. |
 | A3 · Parallel lists | Shell ~828×550, 185 left allocation including gap, two ~310 columns separated by ~8. Sparse utility strip. Group captions live above quiet inset surfaces. Inline track ~30% and number ~10% of column width. Use short subsection dividers. |
@@ -54,4 +56,4 @@ At a logical width of 840, start around 688 high with a 200 rail and a 68 toolba
 
 ## Acceptance
 
-For loose inspiration normalize reference and capture to the same shell width. Exact matching uses the source dimensions and the fidelity checks. Compare the rail boundary, first text baseline, last value edge and number of visible rows. Investigate unexplained landmark shifts over roughly 3% of shell width or repeated row pitch differences over 10%. These are diagnostic cues, not pass guarantees. Do not compress readable text to hit them. At thumbnail size check weight and negative space. At 1:1 check kerning, centers, clipping, thumb alignment and popup anchoring. Check selected, unselected, disabled and sparse states. For variants change structure when asked, keep geometry fixed when comparing materials.
+For inspiration compare only the requested traits at the same shell width. Exact matching uses the source dimensions and the fidelity checks. When matching layout compare the rail boundary, first text baseline, last value edge and number of visible rows. Investigate unexplained landmark shifts over roughly 3% of shell width or repeated row pitch differences over 10%. These are diagnostic cues, not pass guarantees. Do not compress readable text to hit them. At thumbnail size check weight and negative space. At 1:1 check kerning, centers, clipping, thumb alignment and popup anchoring. Check selected, unselected, disabled and sparse states. For variants change structure when asked, keep geometry fixed when comparing materials.

@@ -1,8 +1,12 @@
 # ImAI · ImGui Craft
 
-An agent skill for designing, reproducing and porting **Dear ImGui** menus and overlays. Give your coding agent a project, a screenshot or both. It follows the controls to their state, works with your renderer and checks the result against the brief.
+An agent skill for designing, matching and porting **Dear ImGui** menus and overlays.
 
-[Read the skill](imgui-craft/SKILL.md) · [Short prompt](prompts/lite.md) · [Full guide](prompts/portable.md) · [Download ZIP](https://github.com/mISka-cmd/ImAI/archive/refs/heads/main.zip) · [Russian guide](README.ru.md)
+[Read the skill](imgui-craft/SKILL.md) · [Short prompt](https://raw.githubusercontent.com/mISka-cmd/ImAI/main/prompts/lite.md) · [Full guide](prompts/portable.md) · [Download ZIP](https://github.com/mISka-cmd/ImAI/archive/refs/heads/main.zip) · [Russian guide](README.ru.md)
+
+> **For agents.** Follow the user’s task. The examples below are illustrative. If the goal is missing, ask what to change. If a link fails, say so and request only missing essentials. Edit only the requested target. For a prompt edit, change only the text. Avoid unsolicited files, demos or features.
+>
+> Read images in context. Borrow only the requested trait. Turn visible faults into general checks. Copy only on request. Notice the even row spacing, aligned values and clear selection in SILT. Keep the project's palette and features unless asked to change them. Check for duplicate actions, clipped translations and an unreachable last row in the actual UI.
 
 [![SILT, a Dear ImGui wave editor with a glass panel, shortcut list and sample viewers](examples/silt/preview.png)](examples/silt/README.md)
 
@@ -21,7 +25,7 @@ Use our existing renderer. Compare the result at 100% and 150% scale.
 List any interactions you had to infer from the screenshot.
 ```
 
-**In a chat** such as ChatGPT, Gemini or DeepSeek, paste the [short prompt](prompts/lite.md) followed by your request. Include the relevant source or images. The [single-file guide](prompts/portable.md) is available when you need more detail. A model needs project access and build tools to make and verify changes itself.
+**In ChatGPT, Gemini or DeepSeek**, share the [plain text prompt](https://raw.githubusercontent.com/mISka-cmd/ImAI/main/prompts/lite.md) with your task. If the chat cannot open links, paste the [text](prompts/lite.md). Include the relevant source or images. The [single-file guide](prompts/portable.md) is available when you need more detail. A model needs project access and build tools to make and verify changes itself.
 
 ## Pick the task
 

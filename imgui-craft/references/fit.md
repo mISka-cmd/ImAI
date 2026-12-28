@@ -9,6 +9,10 @@ Compare the affected row with one correct sibling. Capture only that region if p
 - Only text drifts? Inspect font, measured visible string, baseline, inner padding, icon reservation and alignment settings. Leave the hit box in place if correct.
 - Only focused input moves? Inspect caret origin, horizontal scroll and active style padding. Never paint a second string on top of a live editor.
 
+## Check the whole row
+
+Start with the actual content rectangle. Reserve fixed bars, padding and the scrollbar only where the host has not already excluded them. Measure the longest translated label, value, units, icons and gaps together. A centered value can still collide with a neighbor. Align related labels to one edge and controls to the other. If the row is too wide, stack the label above the control and include the new height in the scroll range.
+
 ## Center and measure
 
 Exclude borders and padding once. Decide whether the target is the whole frame or the remaining text slot. For a visually central title with an end icon, reserve the larger side inset on both sides. For a value beside a unit or clear button, center within its actual slot. For a centered icon plus label, center the combined width including the gap. Align the text line vertically with font metrics. If the drawing API expects a baseline, add ascent to the line top using the renderer's leading convention.
